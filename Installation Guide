@@ -1,0 +1,37 @@
+<h6>How to install</h6>
+
+Jetstream runs in your web browser. There's nothing to install, just unzip the files and open the game.
+
+1. Download
+
+On the GitHub page, click the green Code button, then Download ZIP. If you were sent the zip directly, skip this step.
+
+2. Extract the zip
+Windows: right-click the zip, choose Extract All…, then click Extract.
+Mac: double-click the zip and it unpacks into a folder.
+Linux: right-click the zip and choose Extract Here, or run unzip Jetstream.zip.
+
+Extract the zip before playing. If you open the game from inside the zip, the sounds won't load.
+
+3. Play
+
+Open the extracted folder and double-click index.html. The game opens in your browser.
+
+Make sure these stay together in the same folder:
+
+index.html
+warn/   (cockpit warning sounds)
+rio/    (RIO voice)
+Requirements
+A modern browser: Chrome, Edge or Firefox are recommended.
+An internet connection, because the game loads its 3D engine online.
+A computer with basic 3D graphics. If it runs slowly, set Graphics to Low in Settings.
+Troubleshooting
+Problem	Fix
+Black or blank screen	Check your internet connection, then try Chrome or Edge.
+No warning sounds or RIO voice	Make sure you extracted the zip and the warn and rio folders are next to index.html.
+No sound at all	Click once inside the game. Browsers only allow sound after you interact with the page.
+Laggy or stuttering	Settings → Graphics → Low.
+Playing on a phone
+
+Phones don't handle zip files well. Play from the online link instead: https://YOURNAME.github.io/jetstream/ (see the GitHub Pages steps I gave you earlier).
