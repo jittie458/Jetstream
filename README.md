@@ -13,6 +13,7 @@ Pick your fight.
 <h3>An unidentified contact has entered your airspace. You're the only one close enough to reach it.</h3>
 
 Interception is a different kind of fight. You're not hunting a known enemy. You scramble toward a blip on the radar that nobody can identify. NATO pilots launch in the F-22A Raptor and Russian Federation pilots in the MiG-31 Foxhound, two jets built for exactly this job: going fast and getting there first.
+
 <img width="1280" height="640" alt="Blow up your enemies (wide)@1x" src="https://github.com/user-attachments/assets/e28b932f-c6c7-41a1-8995-e69f285f376c" />
 <h3>Jetstream has two ways to fight another jet. You pick your opponent and how skilled they are, then choose how the fight goes down.</h3>
 
