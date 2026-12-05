@@ -1,4 +1,5 @@
-<h4>JETSTREAM</h4>
+<img width="1600" height="800" alt="Jetstream main poster@1x" src="https://github.com/user-attachments/assets/e3d2683d-6baf-4a02-b172-30634533d1a5" />
+<h6>JETSTREAM</h6>
 Jetstream is a 3D jet combat game that runs straight in your web browser, with no downloads and no installs. Pick a fighter, choose your fight, and take to the sky.
 <img width="1280" height="640" alt="Fly all types of jets (wide)@1x" src="https://github.com/user-attachments/assets/0eea3043-90ce-497b-a81a-c43b525231da" />
 <h4>Choose your jet</h4>
