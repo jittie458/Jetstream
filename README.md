@@ -1,4 +1,5 @@
-<img width="2400" height="3600" alt="Intercept targets@2x" src="https://github.com/user-attachments/assets/dd63a940-998b-43ff-9121-9439751cf265" />
-<img width="2400" height="3600" alt="Fly all types of jets@2x" src="https://github.com/user-attachments/assets/35212f92-50c6-485a-a618-27b461b79b0a" />
-<img width="2400" height="3600" alt="Blow up your enemies@2x" src="https://github.com/user-attachments/assets/99f0f7f7-8b54-4e04-a9ed-e0657350d97b" />
+<img width="1280" height="640" alt="Fly all types of jets (wide)@1x" src="https://github.com/user-attachments/assets/52610d64-169b-426f-bc11-cebddb79b976" />
+<img width="1280" height="640" alt="Intercept targets (wide)@1x" src="https://github.com/user-attachments/assets/186dd3d5-740a-46f6-8281-85a8f51af160" />
+<img width="1280" height="640" alt="Blow up your enemies (wide)@1x" src="https://github.com/user-attachments/assets/e28b932f-c6c7-41a1-8995-e69f285f376c" />
+
 
