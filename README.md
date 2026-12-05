@@ -1,7 +1,7 @@
 <h4>JETSTREAM</h4>
 Jetstream is a 3D jet combat game that runs straight in your web browser, with no downloads and no installs. Pick a fighter, choose your fight, and take to the sky.
 <img width="1280" height="640" alt="Fly all types of jets (wide)@1x" src="https://github.com/user-attachments/assets/0eea3043-90ce-497b-a81a-c43b525231da" />
-<h4>Choose your jet
+<h4>Choose your jet</h4>
 
 Fly 11 detailed fighters from both sides of the line. NATO and American pilots can take iconic fighter jets like the F-14D Tomcat, F-22A Raptor, Eurofighter Typhoon,and the Rafale.. On the Russian side it includes jets like the Su-27 Flanker,and the SU-30MKM, with the MiG-31 Foxhound reserved for Interception. Every jet comes with three liveries based on real squadron markings, including the F-14's famous Jolly Rogers. Some jets have their own mechanics: on the F-14, sweep the wings back for top speed or forward for tighter turns.
 Pick your fight.
